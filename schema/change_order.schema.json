@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/change_order.schema.json",
+  "title": "Extracted change order",
+  "description": "One change order extracted from a PDF or pasted text. Every field carries a value and a confidence. A value is null when the document does not state it; it is never guessed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status",
+    "needs_review",
+    "review_reasons"
+  ],
+  "properties": {
+    "project_name": {
+      "$ref": "#/$defs/field",
+      "properties": { "value": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "contract_number": {
+      "$ref": "#/$defs/field",
+      "description": "Only an identifier the document labels as the contract number. Bid, project and PO numbers are not contract numbers.",
+      "properties": { "value": { "type": ["string", "null"] } }
+    },
+    "change_order_number": {
+      "$ref": "#/$defs/field",
+      "description": "This change order's number, written as digits when it is a plain number ('SIX' -> '6', '02' -> '2').",
+      "properties": { "value": { "type": ["string", "null"] } }
+    },
+    "date": {
+      "$ref": "#/$defs/field",
+      "description": "Date of the change order itself, ISO 8601.",
+      "properties": { "value": { "type": ["string", "null"], "format": "date", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" } }
+    },
+    "requested_by": {
+      "$ref": "#/$defs/field",
+      "description": "Party that requested or initiated the change.",
+      "properties": { "value": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "description": {
+      "$ref": "#/$defs/field",
+      "properties": { "value": { "type": ["string", "null"], "minLength": 1 } }
+    },
+    "amount": {
+      "$ref": "#/$defs/field",
+      "description": "Net change to the contract sum made by this change order. Positive = increase, negative = decrease.",
+      "properties": { "value": { "type": ["number", "null"] } }
+    },
+    "schedule_impact_days": {
+      "$ref": "#/$defs/field",
+      "description": "Days added (positive) or removed (negative). 0 when the document says time is unchanged; null when it does not address time.",
+      "properties": { "value": { "type": ["integer", "null"] } }
+    },
+    "approval_status": {
+      "$ref": "#/$defs/field",
+      "properties": { "value": { "enum": ["approved", "pending", "rejected", null] } }
+    },
+    "needs_review": {
+      "type": "boolean",
+      "description": "Range and cross-field rules (amount within ±1e9, days within ±3650, contract sums add up, dates in order) are not schema constraints: a value that breaks one is kept and flagged here. True when any validation check failed, a key field is missing, or any confidence is below 0.6."
+    },
+    "review_reasons": {
+      "type": "array",
+      "description": "Why needs_review is true, one plain sentence per reason. Empty when it is false.",
+      "items": { "type": "string" }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "confidence"],
+      "properties": {
+        "value": true,
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    }
+  }
+}
