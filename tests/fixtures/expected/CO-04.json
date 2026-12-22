@@ -1,0 +1,12 @@
+{
+  "project_name": "Plaza Building Chiller Replacement",
+  "contract_number": null,
+  "change_order_number": "1",
+  "date": "2024-05-14",
+  "requested_by": "Endur Contractors LLC",
+  "description": "PCO-01 relocate Easy Water System to basement; PCO-02 relocate valves to Chiller-3; PCO-03 freeze heating water lines; PCO-04 contract time extension for chiller testing.",
+  "amount": -18542.0,
+  "schedule_impact_days": 90,
+  "approval_status": "pending",
+  "needs_review": true
+}
