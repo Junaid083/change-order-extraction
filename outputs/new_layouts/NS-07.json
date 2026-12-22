@@ -1,0 +1,43 @@
+{
+  "project_name": {
+    "value": "Fort Leavenworth Barracks Roof Repair",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": "W912DQ-23-C-4011",
+    "confidence": 0.85
+  },
+  "change_order_number": {
+    "value": "P00004",
+    "confidence": 0.86
+  },
+  "date": {
+    "value": "2024-08-15",
+    "confidence": 0.9
+  },
+  "requested_by": {
+    "value": "USACE Kansas City District",
+    "confidence": 0.81
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": 43118.0,
+    "confidence": 0.9
+  },
+  "schedule_impact_days": {
+    "value": 30,
+    "confidence": 0.77
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.5
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "approval_status: signatures are only visible in page images, which were not used",
+    "description: low confidence (0.30)"
+  ]
+}

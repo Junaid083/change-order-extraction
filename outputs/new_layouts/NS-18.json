@@ -1,0 +1,44 @@
+{
+  "project_name": {
+    "value": "Lakeside Clubhouse",
+    "confidence": 0.72
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "change_order_number": {
+    "value": "4",
+    "confidence": 0.72
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.63
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.54
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": 640.0,
+    "confidence": 0.71
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.5
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "requested_by: low confidence (0.54)",
+    "description: low confidence (0.30)",
+    "approval_status: low confidence (0.50)"
+  ]
+}

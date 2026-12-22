@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "SR 530 Utility Crossing",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.9
+  },
+  "date": {
+    "value": "2025-11-05",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Cannon Construction",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "Project IT24.7 – SR530 utility crossing fiber installation. Change order No. 2 to include WSST.",
+    "confidence": 0.67
+  },
+  "amount": {
+    "value": 1097.27,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.77
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "contract_number 'IT24.7' is labelled as another number (project, bid, PO) in 'Project No:  IT24.7'"
+  ]
+}

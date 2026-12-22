@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "Maple Grove Senior Housing",
+    "confidence": 0.81
+  },
+  "contract_number": {
+    "value": "MG-2210",
+    "confidence": 0.78
+  },
+  "change_order_number": {
+    "value": "14",
+    "confidence": 0.78
+  },
+  "date": {
+    "value": "2024-09-09",
+    "confidence": 0.71
+  },
+  "requested_by": {
+    "value": "Brightline Electric Co.",
+    "confidence": 0.81
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": -7425.0,
+    "confidence": 0.9
+  },
+  "schedule_impact_days": {
+    "value": 6,
+    "confidence": 0.73
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "description: low confidence (0.30)"
+  ]
+}

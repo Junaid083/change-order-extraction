@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Lakeview Middle School Gym Addition",
+    "confidence": 0.9
+  },
+  "contract_number": {
+    "value": "LMS-2024-088",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "12",
+    "confidence": 0.9
+  },
+  "date": {
+    "value": "2025-02-14",
+    "confidence": 0.9
+  },
+  "requested_by": {
+    "value": "Lakeview Unified School District",
+    "confidence": 0.85
+  },
+  "description": {
+    "value": "Delete acoustic wall panels in the east corridor per owner direction; panels to be furnished by owner under a separate contract.",
+    "confidence": 0.88
+  },
+  "amount": {
+    "value": -9750.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

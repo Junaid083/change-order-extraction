@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "Elm Street Culvert Replacement",
+    "confidence": 0.81
+  },
+  "contract_number": {
+    "value": "ESC-19-204",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "7",
+    "confidence": 0.78
+  },
+  "date": {
+    "value": "2025-07-03",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Northgate Civil Engineering (design change)",
+    "confidence": 0.88
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": 64300.0,
+    "confidence": 0.83
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.85
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.75
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "description: low confidence (0.30)"
+  ]
+}

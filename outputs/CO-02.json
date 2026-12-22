@@ -1,0 +1,43 @@
+{
+  "project_name": {
+    "value": "24-216 Bridge 158",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2026-10-16",
+    "confidence": 0.9
+  },
+  "requested_by": {
+    "value": "Hoosier Pride Excavating Inc.",
+    "confidence": 0.81
+  },
+  "description": {
+    "value": "ITEM SEE ATTACHMENT 24-216 Bridge No. 158 IC 642 with Explanations",
+    "confidence": 0.76
+  },
+  "amount": {
+    "value": -17180.23,
+    "confidence": 0.45
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "contract sum does not add up: 676,835.23 + -17,180.23 = 659,655.00, but the document says 643,655.00",
+    "amount: low confidence (0.45)"
+  ]
+}

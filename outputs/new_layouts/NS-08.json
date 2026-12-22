@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "Route 9 Resurfacing, Phase 2",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "2024-117",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2024-05-07",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Department of Transportation",
+    "confidence": 0.61
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": -2500.0,
+    "confidence": 0.73
+  },
+  "schedule_impact_days": {
+    "value": -3,
+    "confidence": 0.85
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "description: low confidence (0.30)"
+  ]
+}

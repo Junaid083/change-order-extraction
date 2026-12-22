@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Pinecrest Library HVAC Retrofit",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": "PL-2025-03",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "8",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2025-06-12",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Pinecrest Public Library",
+    "confidence": 0.88
+  },
+  "description": {
+    "value": "Replace two failed rooftop unit curbs found during demolition.",
+    "confidence": 0.87
+  },
+  "amount": {
+    "value": 5640.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

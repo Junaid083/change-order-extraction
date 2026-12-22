@@ -1,0 +1,43 @@
+{
+  "project_name": {
+    "value": "Mercy Clinic Tenant Improvement",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "change_order_number": {
+    "value": "11",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2025-10-02",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Mercy Health Facilities",
+    "confidence": 0.88
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": 3960.0,
+    "confidence": 0.85
+  },
+  "schedule_impact_days": {
+    "value": 2,
+    "confidence": 0.73
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "contract_number '23-418' is labelled as another number (project, bid, PO) in 'Job No. 23-418'",
+    "description: low confidence (0.30)"
+  ]
+}

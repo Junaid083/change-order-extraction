@@ -1,0 +1,43 @@
+{
+  "project_name": {
+    "value": "Copy Of Franklin Active Adult Center",
+    "confidence": 0.89
+  },
+  "contract_number": {
+    "value": "24-102",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "6",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2024-09-27",
+    "confidence": 0.88
+  },
+  "requested_by": {
+    "value": "DeWees Construction Inc.",
+    "confidence": 0.7
+  },
+  "description": {
+    "value": "Add additional parking in north east corner of parking lot.",
+    "confidence": 0.68
+  },
+  "amount": {
+    "value": 77583.0,
+    "confidence": 0.48
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "the cost breakdown adds up to 78,043.00, not the amount 77,583.00",
+    "amount: low confidence (0.48)"
+  ]
+}

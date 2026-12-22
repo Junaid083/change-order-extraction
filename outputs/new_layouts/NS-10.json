@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Hillside Elementary Playground",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "HES-PG-09",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.9
+  },
+  "date": {
+    "value": "2026-01-22",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Granite Peak Builders Inc.",
+    "confidence": 0.79
+  },
+  "description": {
+    "value": "Weather delay for poured-in-place surfacing; no change in cost.",
+    "confidence": 0.81
+  },
+  "amount": {
+    "value": 0.0,
+    "confidence": 0.85
+  },
+  "schedule_impact_days": {
+    "value": 10,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

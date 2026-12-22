@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Clearwater Intake Screen Upgrade",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": "W-2287",
+    "confidence": 0.81
+  },
+  "change_order_number": {
+    "value": "5",
+    "confidence": 0.83
+  },
+  "date": {
+    "value": "2025-04-02",
+    "confidence": 0.9
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "description": {
+    "value": "Add stainless steel screen guides at intake bays 2 and 3.",
+    "confidence": 0.87
+  },
+  "amount": {
+    "value": 7200.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 21,
+    "confidence": 0.81
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

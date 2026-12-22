@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "US 101/N of SR 107 Stabilize Slope",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": "009430",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2019-10-14",
+    "confidence": 0.95
+  },
+  "requested_by": {
+    "value": "Engineer",
+    "confidence": 0.74
+  },
+  "description": {
+    "value": "This change order provides the Contractor compensation for additional effort associated with loose rip rap obstructions encountered during the drilling of shafts and schedule recovery to achieve completion of the drilled shaft work no later than October 31, 2019 and completion of the embankment no later than November 5, 2019. This Contract provides for the installation of 575 rock filled drilled…",
+    "confidence": 0.68
+  },
+  "amount": {
+    "value": 780000.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 20,
+    "confidence": 0.88
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

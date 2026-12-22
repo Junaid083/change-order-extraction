@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "Harbor Point Seawall Repair",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.85
+  },
+  "date": {
+    "value": "2024-11-20",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Bayside Marine Construction Inc.",
+    "confidence": 0.79
+  },
+  "description": {
+    "value": "Replace 40 LF of corroded sheet pile cap identified during dive inspection.",
+    "confidence": 0.83
+  },
+  "amount": {
+    "value": 18775.5,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.81
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "contract_number 'CO-003' is a change order number, not a contract number"
+  ]
+}

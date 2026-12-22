@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Cedar Hollow Elementary Gym Floor",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2026-02-05",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "description": {
+    "value": "Replace water-damaged subfloor panels found under the bleachers.",
+    "confidence": 0.87
+  },
+  "amount": {
+    "value": 9870.0,
+    "confidence": 0.9
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.72
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

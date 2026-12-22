@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Riverbend Park Restroom",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "RPR-001",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2025-10-27",
+    "confidence": 0.89
+  },
+  "requested_by": {
+    "value": "Oak & Stone Construction",
+    "confidence": 0.61
+  },
+  "description": {
+    "value": "Add a second hand dryer and an exterior hose bib.",
+    "confidence": 0.87
+  },
+  "amount": {
+    "value": 2310.0,
+    "confidence": 0.95
+  },
+  "schedule_impact_days": {
+    "value": 0,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

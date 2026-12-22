@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Tri-County Landfill Cell 7",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "TC-LF-07",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "21",
+    "confidence": 0.78
+  },
+  "date": {
+    "value": "2025-01-30",
+    "confidence": 0.8
+  },
+  "requested_by": {
+    "value": "Tri-County Solid Waste Authority",
+    "confidence": 0.88
+  },
+  "description": {
+    "value": "Additional geomembrane anchor trench along the east berm.",
+    "confidence": 0.87
+  },
+  "amount": {
+    "value": 112600.0,
+    "confidence": 0.9
+  },
+  "schedule_impact_days": {
+    "value": 15,
+    "confidence": 0.85
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

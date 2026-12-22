@@ -1,0 +1,40 @@
+{
+  "project_name": {
+    "value": "Harbor View Medical Office Building",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": "HV-MOB-2201",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "9",
+    "confidence": 0.9
+  },
+  "date": {
+    "value": "2026-04-14",
+    "confidence": 0.71
+  },
+  "requested_by": {
+    "value": "Harbor View Health Partners",
+    "confidence": 0.87
+  },
+  "description": {
+    "value": "Relocate the MRI suite shielding wall 4 feet east per revised equipment layout.",
+    "confidence": 0.88
+  },
+  "amount": {
+    "value": 18450.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.9
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": false,
+  "review_reasons": []
+}

@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "RFB 2023-144 Plaza Building Chiller Replacement",
+    "confidence": 0.85
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "change_order_number": {
+    "value": "1",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2024-05-14",
+    "confidence": 0.89
+  },
+  "requested_by": {
+    "value": "ENDUR CONTRACTORS LLC",
+    "confidence": 0.81
+  },
+  "description": {
+    "value": "PCO-01 Scope of work includes removing the sweeper piping on the roof and relocating the Easy Water System to the basement base on ASI-01. PCO-02 Scope of work includes relocating valves to the existing Chiller-3 to…",
+    "confidence": 0.81
+  },
+  "amount": {
+    "value": -18542.0,
+    "confidence": 0.97
+  },
+  "schedule_impact_days": {
+    "value": 90,
+    "confidence": 0.81
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "contract_number 'RFB 2023-144' is labelled as another number (project, bid, PO) in 'RFB 2023-144 Plaza Building Chiller Replacement Contract For'"
+  ]
+}

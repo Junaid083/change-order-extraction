@@ -1,0 +1,42 @@
+{
+  "project_name": {
+    "value": "Oakridge County Fleet Maintenance Building Reroof",
+    "confidence": 0.95
+  },
+  "contract_number": {
+    "value": "OC-PW-2025-17",
+    "confidence": 0.95
+  },
+  "change_order_number": {
+    "value": "2",
+    "confidence": 0.95
+  },
+  "date": {
+    "value": "2025-12-18",
+    "confidence": 0.89
+  },
+  "requested_by": {
+    "value": "Summit Roofing & Sheet Metal",
+    "confidence": 0.77
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.3
+  },
+  "amount": {
+    "value": 24840.0,
+    "confidence": 0.9
+  },
+  "schedule_impact_days": {
+    "value": 5,
+    "confidence": 0.85
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.8
+  },
+  "needs_review": true,
+  "review_reasons": [
+    "description: low confidence (0.30)"
+  ]
+}
